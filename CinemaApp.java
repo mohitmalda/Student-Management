@@ -13,6 +13,7 @@ public class CinemaApp {
           t3.join();
           System.out.println("Booking window closed");
           System.out.println("HI");
+          System.out.println("NO");
     }
 }
 class TicketCounter{
