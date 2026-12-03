@@ -14,7 +14,7 @@ public class CinemaApp {
           System.out.println("Booking window closed");
           System.out.println("HI");
           System.out.println("NO");
-          String name="Khusal";
+          String name="Mohit";
     }
 }
 class TicketCounter{
